@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi 👋 I'm a Computer Engineering student
 
-<!--
-**Hoang047/Hoang047** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Major: Computer Engineering  
+🏫 University: Ho Chi Minh City University of Technology  
 
-Here are some ideas to get you started:
+### 🔧 Skills & Tools
+- Programming: C, C++, Python
+- Basic knowledge of Data Structures & Algorithms
+- Familiar with Microcontrollers and Embedded Systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📌 Interests
+- Embedded Systems
+- Software Development
+- Computer Systems
+
+
