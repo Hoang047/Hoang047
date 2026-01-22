@@ -10,7 +10,6 @@
 
 ### 📌 Interests
 - Embedded Systems
-- Software Development
 - Computer Systems
 
 
